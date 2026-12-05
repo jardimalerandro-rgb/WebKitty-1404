@@ -1,0 +1,52 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WebKitty PS4 14.04</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090914;color:white;font-family:Arial,sans-serif}
+header{padding:25px;background:#171329;text-align:center;border-bottom:2px solid #8b45d9}
+h1{color:#bd83ff;font-size:30px}
+main{padding:20px;max-width:650px;margin:auto}
+.card{background:#191629;border:1px solid #68429b;border-radius:15px;padding:20px;margin:18px 0}
+button{width:100%;padding:15px;margin-top:12px;border:0;border-radius:10px;background:#8745ce;color:white;font-size:16px;font-weight:bold}
+p{color:#ccc;line-height:1.5}
+small{color:#aaa}
+#result{color:#ffbd75;margin-top:15px}
+</style>
+</head>
+<body>
+<header>
+<h1>WEBKITTY</h1>
+<p>PS4 Homebrew Interface</p>
+<small>Firmware sélectionné : 14.04</small>
+</header>
+<main>
+<div class="card">
+<h2>Accueil</h2>
+<p>Bienvenue sur WebKitty PS4 14.04.</p>
+<p>Interface de démonstration.</p>
+</div>
+<div class="card">
+<h2>GoldHEN</h2>
+<p>Gestionnaire de démonstration GoldHEN.</p>
+<button onclick="activate()">Essayer d'activer GoldHEN</button>
+<p id="result"></p>
+</div>
+<div class="card">
+<h2>Outils</h2>
+<button onclick="alert('Démonstration uniquement')">Payloads</button>
+<button onclick="alert('Démonstration uniquement')">Paramètres</button>
+</div>
+</main>
+<script>
+function activate(){
+document.getElementById('result').textContent=
+"Simulation terminée : aucun exploit ni GoldHEN n'a été exécuté. La PS4 n'a pas été modifiée.";
+}
+</script>
+</body>
+</html>
